@@ -95,6 +95,11 @@ This project was done together with Claude AI. AI wrote most of the code, analys
 ElevenLabs was used to synthesise the voice. What I did: outlined the project structure, ran the code and verified the AI's output,
 and guided and corrected the AI's actions. Details: [AI-NOTES.md](AI-NOTES.md).
 
+## Acknowledgements
+
+Thank you to Professor Chris Piech, Professor Mehran Sahami and Dr. Kelly Cochran for creating Probability for AI
+and offering it free to everyone, and to Section Leader Sinem Erisken for leading the live sections in her own time.
+
 ## Licence and credits
 
 - Code: MIT ([LICENSE](LICENSE)).
