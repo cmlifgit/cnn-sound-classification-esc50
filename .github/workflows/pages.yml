@@ -1,0 +1,47 @@
+# Builds the website in site/ and publishes it with GitHub Pages every time main changes.
+# One-time setting on GitHub: Settings → Pages → Source: "GitHub Actions".
+name: Publish website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install packages
+        run: npm install --no-audit --no-fund
+        working-directory: site
+      - name: Check the course's website rules
+        run: node tools/check.mjs
+        working-directory: site
+      - name: Build (page addresses start with the repository name)
+        run: npm run build
+        working-directory: site
+        env:
+          BASE: /${{ github.event.repository.name }}/
+      - name: Add the explorer pages, if any
+        run: if [ -n "$(ls -A explorers 2>/dev/null)" ]; then mkdir -p site/dist/explorers && cp -r explorers/. site/dist/explorers/; fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

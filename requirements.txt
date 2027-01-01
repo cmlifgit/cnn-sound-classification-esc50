@@ -1,0 +1,13 @@
+# Python packages for the notebooks. Install with:  pip install -r requirements.txt
+# For a GPU on your own computer, install PyTorch first from https://pytorch.org (pick your CUDA version).
+# Google Colab already has all of these.
+numpy
+pandas
+scipy
+matplotlib
+librosa
+soundfile
+scikit-learn
+torch
+openpyxl
+jupyter

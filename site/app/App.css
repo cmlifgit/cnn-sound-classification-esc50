@@ -1,0 +1,15 @@
+/* Page-wide styles for the ESC-50 project site (imported by App.tsx). */
+body { margin: 0; background: #FFFFFF; }
+  .site a { color: #8C1515; text-decoration: underline; text-underline-offset: 3px; }
+  .site a:hover { color: #5E0E0E; }
+  .site a:focus-visible, .site button:focus-visible { outline: 3px solid #2E2D29; outline-offset: 3px; border-radius: 2px; }
+  .skip { position: absolute; left: 8px; top: -60px; background: #2E2D29; color: #fff !important; padding: 8px 12px; z-index: 10; }
+  .skip:focus { top: 8px; }
+  .site h1, .site h2, .site h3 { font-family: Georgia, 'Times New Roman', serif; }
+  .site h2 { color: #8C1515; }
+  .site .num { font-variant-numeric: tabular-nums; }
+  .site math { font-size: 1.15em; }
+  @media (max-width: 720px) { .site h1 { font-size: 36px !important; } }
+
+.step-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 12px; align-items: stretch; }
+@media (max-width: 1400px) { .step-row { grid-template-columns: 1fr; } }

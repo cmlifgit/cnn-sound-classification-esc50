@@ -1,0 +1,13 @@
+# The dataset is downloaded by project_paths.py, not stored in the repository (about 600 MB, CC BY-NC 3.0).
+ESC-50/
+ESC-50-master.zip
+# Files the notebooks create when they run.
+data/
+models/
+# Website build output and packages.
+site/node_modules/
+site/dist/
+# Python and Jupyter leftovers.
+__pycache__/
+.ipynb_checkpoints/
+.venv/
