@@ -635,7 +635,7 @@ export default function App() {
         <nav aria-label="Page sections" style={{ maxWidth: 1120, margin: "0 auto", padding: "14px 24px", display: "flex", flexWrap: "wrap", gap: "8px 24px", alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 12 }}><EarLogo size={40} /><span style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 22 }}>Machine vs. Ear</span></div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "4px 20px", fontSize: 16 }}>
-            <a href="#question">Question</a><a href="#map">Course map</a><a href="#final">Locked test</a><a href="#listen">Listen</a><a href="#failed">What didn't work</a><a href="#thanks">Thank you</a>
+            <a href="#question">Question</a><a href="#map">Course map</a><a href="#final">Locked test</a><a href="#listen">Listen</a><a href="#failed">What didn't work</a>
           </div>
         </nav>
       </header>
@@ -908,14 +908,6 @@ export default function App() {
             <li>The abstain rule promised 95% on fold 4 and delivered 92.9% on fold 5.</li>
             <li>The CNN dropped the most from fold 4 to fold 5: −10.3 points, against −6.0 and −2.3 for the two older models.</li>
           </ul>
-        </section>
-
-        <section id="thanks" aria-labelledby="thanks-h" style={{ padding: "40px 0 48px", borderTop: `1px solid ${C.line}` }}>
-          <h2 id="thanks-h" style={{ margin: "0 0 16px", fontSize: 32 }}>Thank you</h2>
-          <div style={{ background: C.stone, borderRadius: 12, padding: 28, fontSize: 18, lineHeight: 1.6, color: C.ink, maxWidth: "78ch" }}>
-            <p style={{ margin: "0 0 18px" }}><strong style={{ fontFamily: SERIF, fontSize: 20 }}>To Professor Chris Piech, Professor Mehran Sahami and Dr. Kelly Cochran:</strong> thank you for creating Probability for AI, offering it free, and teaching it to everyone. This class made a real difference to how I understand AI, and it will remain one of the most important classes of my AI journey, and of my life.</p>
-            <p style={{ margin: 0 }}><strong style={{ fontFamily: SERIF, fontSize: 20 }}>To Sinem Erisken, Section Leader:</strong> thank you for leading the live sections and for giving us your own free time. You made the class much easier to follow.</p>
-          </div>
         </section>
 
         <footer style={{ borderTop: `1px solid ${C.line}`, paddingTop: 28, fontSize: 16, lineHeight: 1.6, color: C.muted, display: "flex", flexWrap: "wrap", gap: 24 }}>
